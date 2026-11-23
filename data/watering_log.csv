@@ -125,3 +125,6 @@ date,zone,deficit_mm,rain_next_2d_mm,verdict
 2026-11-22,tomatoes,0.0,2.0,OK
 2026-11-22,lawn,0.0,2.0,OK
 2026-11-22,succulents,0.0,2.0,OK
+2026-11-23,tomatoes,0.0,1.1,OK
+2026-11-23,lawn,0.0,1.1,OK
+2026-11-23,succulents,0.0,1.1,OK
