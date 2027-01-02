@@ -239,3 +239,6 @@ date,zone,deficit_mm,rain_next_2d_mm,verdict
 2027-01-01,tomatoes,0.0,8.1,OK
 2027-01-01,lawn,0.0,8.1,OK
 2027-01-01,succulents,0.0,8.1,OK
+2027-01-02,tomatoes,0.0,4.6,OK
+2027-01-02,lawn,0.0,4.6,OK
+2027-01-02,succulents,0.0,4.6,OK
